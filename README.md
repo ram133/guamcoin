@@ -21,7 +21,7 @@ Educational + experimental. Designed to be easy to understand, fork, and extend.
 - **Want a custom version, wallet, or local deployment?** → Live sessions at $1/min or productized packages via [services](https://github.com/ram133/services)
 - **Full product catalog & automation systems** → [Digital Factory](https://github.com/ram133/digital_factory)
 
-Contact: Signal +1 (671) 685-9138 · crh2123@icloud.com · [ray.services](https://www.ray.services)
+Contact: Signal +1 (671) 685-9138 · crh2509@icloud.com · [ray.services](https://www.ray.services)
 
 ---
 
